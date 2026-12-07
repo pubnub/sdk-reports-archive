@@ -1,97 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="" tests="196" skipped="0" failures="0" errors="138" time="0.691186569">
-  <testsuite name="Authorization Failure Reporting" tests="4" skipped="0" failures="0" errors="0" time="0.037265672">
-    <testcase name="Publish simple message with valid ttl and auth permissions" status="passed" time="0.016097352"></testcase>
-    <testcase name="Publish simple message with expired auth token" status="passed" time="0.005096586"></testcase>
-    <testcase name="Publish simple message with invalid auth permissions" status="passed" time="0.005217734"></testcase>
-    <testcase name="Publish fails due to revoked token" status="passed" time="0.005798716"></testcase>
+<testsuites name="" tests="196" skipped="0" failures="0" errors="138" time="0.479081827">
+  <testsuite name="Authorization Failure Reporting" tests="4" skipped="0" failures="0" errors="0" time="0.029166492">
+    <testcase name="Publish simple message with valid ttl and auth permissions" status="passed" time="0.012788106"></testcase>
+    <testcase name="Publish simple message with expired auth token" status="passed" time="0.005005304"></testcase>
+    <testcase name="Publish simple message with invalid auth permissions" status="passed" time="0.003789682"></testcase>
+    <testcase name="Publish fails due to revoked token" status="passed" time="0.003241264"></testcase>
   </testsuite>
-  <testsuite name="Crypto module" tests="49" skipped="0" failures="0" errors="0" time="0.073303265">
-    <testcase name="AES-CBC cryptor data header can be processed #1" status="passed" time="0.000465206"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #2" status="passed" time="0.000764251"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #3" status="passed" time="0.000258922"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #4" status="passed" time="0.00021482"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #5" status="passed" time="0.000189964"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #6" status="passed" time="0.000254035"></testcase>
-    <testcase name="AES-CBC cryptor data header can be processed #7" status="passed" time="0.000605177"></testcase>
-    <testcase name="Empty data encryption should fail #1" status="passed" time="0.000249604"></testcase>
-    <testcase name="Empty data encryption should fail #2" status="passed" time="0.000204612"></testcase>
-    <testcase name="Empty data encryption should fail #3" status="passed" time="0.000216804"></testcase>
-    <testcase name="Empty data encryption should fail #4" status="passed" time="0.000198459"></testcase>
-    <testcase name="Empty stream data encryption should fail #1" status="passed" time="0.000853226"></testcase>
-    <testcase name="Empty stream data encryption should fail #2" status="passed" time="0.000179365"></testcase>
-    <testcase name="Empty stream data encryption should fail #3" status="passed" time="0.000190995"></testcase>
-    <testcase name="Empty stream data encryption should fail #4" status="passed" time="0.000196336"></testcase>
-    <testcase name="Empty data decryption should fail #1" status="passed" time="0.000170568"></testcase>
-    <testcase name="Empty data decryption should fail #2" status="passed" time="0.000451289"></testcase>
-    <testcase name="Empty data decryption should fail #3" status="passed" time="0.000184083"></testcase>
-    <testcase name="Empty data decryption should fail #4" status="passed" time="0.000212546"></testcase>
-    <testcase name="Empty data decryption should fail #5" status="passed" time="0.000222734"></testcase>
-    <testcase name="Empty stream data decryption should fail #1" status="passed" time="0.000176208"></testcase>
-    <testcase name="Empty stream data decryption should fail #2" status="passed" time="0.001160391"></testcase>
-    <testcase name="Empty stream data decryption should fail #3" status="passed" time="0.000199431"></testcase>
-    <testcase name="Empty stream data decryption should fail #4" status="passed" time="0.000177571"></testcase>
-    <testcase name="Empty stream data decryption should fail #5" status="passed" time="0.000200293"></testcase>
-    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #1" status="passed" time="0.003216856"></testcase>
-    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #2" status="passed" time="0.001442155"></testcase>
-    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #3" status="passed" time="0.000271656"></testcase>
-    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #4" status="passed" time="0.000527685"></testcase>
-    <testcase name="Stream data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #1" status="passed" time="0.002437807"></testcase>
-    <testcase name="Stream data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #2" status="passed" time="0.000230689"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #1" status="passed" time="0.001048682"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #2" status="passed" time="0.000550275"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #3" status="passed" time="0.000202016"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #4" status="passed" time="0.000229136"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #5" status="passed" time="0.001563248"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #6" status="passed" time="0.000500592"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #7" status="passed" time="0.000194742"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #8" status="passed" time="0.000192849"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #9" status="passed" time="0.001341818"></testcase>
-    <testcase name="Cryptor is able to process sample files as binary #10" status="passed" time="0.00020954"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #1" status="passed" time="0.001266999"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #2" status="passed" time="0.000196526"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #3" status="passed" time="0.002774364"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #4" status="passed" time="0.000212004"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #5" status="passed" time="0.001192921"></testcase>
-    <testcase name="Cryptor is able to process sample files as stream #6" status="passed" time="0.000196636"></testcase>
-    <testcase name="Crypto module can handle encrypted data from different cryptors #1" status="passed" time="0.001341087"></testcase>
-    <testcase name="Crypto module can handle encrypted data from different cryptors #2" status="passed" time="0.000617239"></testcase>
+  <testsuite name="Crypto module" tests="49" skipped="0" failures="0" errors="0" time="0.054998443">
+    <testcase name="AES-CBC cryptor data header can be processed #1" status="passed" time="0.000165163"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #2" status="passed" time="0.000144814"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #3" status="passed" time="0.000146866"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #4" status="passed" time="0.000611611"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #5" status="passed" time="0.000147838"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #6" status="passed" time="0.000154307"></testcase>
+    <testcase name="AES-CBC cryptor data header can be processed #7" status="passed" time="0.000127108"></testcase>
+    <testcase name="Empty data encryption should fail #1" status="passed" time="0.000314133"></testcase>
+    <testcase name="Empty data encryption should fail #2" status="passed" time="0.000518674"></testcase>
+    <testcase name="Empty data encryption should fail #3" status="passed" time="0.00016921"></testcase>
+    <testcase name="Empty data encryption should fail #4" status="passed" time="0.000137803"></testcase>
+    <testcase name="Empty stream data encryption should fail #1" status="passed" time="0.000136651"></testcase>
+    <testcase name="Empty stream data encryption should fail #2" status="passed" time="0.000139115"></testcase>
+    <testcase name="Empty stream data encryption should fail #3" status="passed" time="0.000680142"></testcase>
+    <testcase name="Empty stream data encryption should fail #4" status="passed" time="0.000130993"></testcase>
+    <testcase name="Empty data decryption should fail #1" status="passed" time="0.000133857"></testcase>
+    <testcase name="Empty data decryption should fail #2" status="passed" time="0.000131003"></testcase>
+    <testcase name="Empty data decryption should fail #3" status="passed" time="0.000126757"></testcase>
+    <testcase name="Empty data decryption should fail #4" status="passed" time="0.000371577"></testcase>
+    <testcase name="Empty data decryption should fail #5" status="passed" time="0.000134538"></testcase>
+    <testcase name="Empty stream data decryption should fail #1" status="passed" time="0.000126356"></testcase>
+    <testcase name="Empty stream data decryption should fail #2" status="passed" time="0.000141268"></testcase>
+    <testcase name="Empty stream data decryption should fail #3" status="passed" time="0.000129681"></testcase>
+    <testcase name="Empty stream data decryption should fail #4" status="passed" time="0.000870062"></testcase>
+    <testcase name="Empty stream data decryption should fail #5" status="passed" time="0.000141118"></testcase>
+    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #1" status="passed" time="0.001124156"></testcase>
+    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #2" status="passed" time="0.001114692"></testcase>
+    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #3" status="passed" time="0.000172043"></testcase>
+    <testcase name="Data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #4" status="passed" time="0.000156501"></testcase>
+    <testcase name="Stream data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #1" status="passed" time="0.002787686"></testcase>
+    <testcase name="Stream data encrypted with legacy AES-CBC cryptor is decryptable with legacy implementation #2" status="passed" time="0.000180766"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #1" status="passed" time="0.000372098"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #2" status="passed" time="0.001282419"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #3" status="passed" time="0.000166926"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #4" status="passed" time="0.000148178"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #5" status="passed" time="0.000344347"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #6" status="passed" time="0.001095143"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #7" status="passed" time="0.000174657"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #8" status="passed" time="0.000150282"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #9" status="passed" time="0.000370205"></testcase>
+    <testcase name="Cryptor is able to process sample files as binary #10" status="passed" time="0.000151783"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #1" status="passed" time="0.001836785"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #2" status="passed" time="0.00016247"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #3" status="passed" time="0.00088234"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #4" status="passed" time="0.000358308"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #5" status="passed" time="0.001021635"></testcase>
+    <testcase name="Cryptor is able to process sample files as stream #6" status="passed" time="0.000189549"></testcase>
+    <testcase name="Crypto module can handle encrypted data from different cryptors #1" status="passed" time="0.00036655"></testcase>
+    <testcase name="Crypto module can handle encrypted data from different cryptors #2" status="passed" time="0.000748854"></testcase>
   </testsuite>
-  <testsuite name="Event Engine" tests="6" skipped="0" failures="0" errors="6" time="0.018857488">
-    <testcase name="Successfully receive messages" status="undefined" time="0.001204891">
+  <testsuite name="Event Engine" tests="6" skipped="0" failures="0" errors="6" time="0.017260635">
+    <testcase name="Successfully receive messages" status="undefined" time="0.001003709">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully restore subscribe" status="undefined" time="0.001217216">
+    <testcase name="Successfully restore subscribe" status="undefined" time="0.001105769">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step I subscribe with timetoken 12345678901234567" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully restore subscribe with failures" status="undefined" time="0.003442958">
+    <testcase name="Successfully restore subscribe with failures" status="undefined" time="0.001047193">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe with timetoken 12345678901234567" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Complete handshake failure" status="undefined" time="0.001064331">
+    <testcase name="Complete handshake failure" status="undefined" time="0.000922139">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive an error in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Handshake failure recovery" status="undefined" time="0.001136365">
+    <testcase name="Handshake failure recovery" status="undefined" time="0.000999031">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Receiving failure recovery" status="undefined" time="0.001149189">
+    <testcase name="Receiving failure recovery" status="undefined" time="0.001017298">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
@@ -99,41 +99,41 @@
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Event Engine" tests="6" skipped="0" failures="0" errors="6" time="0.014268867">
-    <testcase name="Successfully receive messages" status="undefined" time="0.001204062">
+  <testsuite name="Event Engine" tests="6" skipped="0" failures="0" errors="6" time="0.014988528">
+    <testcase name="Successfully receive messages" status="undefined" time="0.000960495">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully restore subscribe" status="undefined" time="0.001287186">
+    <testcase name="Successfully restore subscribe" status="undefined" time="0.001139468">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step I subscribe with timetoken 12345678901234567" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully restore subscribe with failures" status="undefined" time="0.001361845">
+    <testcase name="Successfully restore subscribe with failures" status="undefined" time="0.001073862">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe with timetoken 12345678901234567" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Complete handshake failure" status="undefined" time="0.001216074">
+    <testcase name="Complete handshake failure" status="undefined" time="0.002370262">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive an error in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Handshake failure recovery" status="undefined" time="0.001215955">
+    <testcase name="Handshake failure recovery" status="undefined" time="0.001126479">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
-    <testcase name="Receiving failure recovery" status="undefined" time="0.001276035">
+    <testcase name="Receiving failure recovery" status="undefined" time="0.001127781">
       <error message="Step the demo keyset with event engine enabled" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
@@ -141,53 +141,53 @@
       <error message="Step I observe the following:" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Files" tests="5" skipped="0" failures="0" errors="5" time="0.014637842">
-    <testcase name="Listing files" status="undefined" time="0.001674027">
+  <testsuite name="Files" tests="5" skipped="0" failures="0" errors="5" time="0.011018039">
+    <testcase name="Listing files" status="undefined" time="0.001201209">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I list files" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publishing file message" status="undefined" time="0.001285784">
+    <testcase name="Publishing file message" status="undefined" time="0.000948246">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish file message" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publishing file message failure" status="undefined" time="0.001193091">
+    <testcase name="Publishing file message failure" status="undefined" time="0.000909219">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish file message" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Deleting a file" status="undefined" time="0.002175119">
+    <testcase name="Deleting a file" status="undefined" time="0.002024092">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I delete file" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Downloading a file" status="undefined" time="0.001183391">
+    <testcase name="Downloading a file" status="undefined" time="0.000897421">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I download file" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Get channels and groups presence" tests="4" skipped="0" failures="0" errors="4" time="0.015967188">
-    <testcase name="Check active clients on channel without subscribers" status="undefined" time="0.002905011">
+  <testsuite name="Get channels and groups presence" tests="4" skipped="0" failures="0" errors="4" time="0.007055583">
+    <testcase name="Check active clients on channel without subscribers" status="undefined" time="0.000891022">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence on &#39;test-channel&#39; channel with presence state" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step there is no active clients" type="undefined"></error>
     </testcase>
-    <testcase name="Check active clients on channel with subscribers" status="undefined" time="0.001892153">
+    <testcase name="Check active clients on channel with subscribers" status="undefined" time="0.000895259">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence on &#39;test-channel&#39; channel with presence state" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step there is active clients" type="undefined"></error>
     </testcase>
-    <testcase name="Check active clients on channel without subscribers and with presence state set with presence/data endpoint" status="undefined" time="0.001639973">
+    <testcase name="Check active clients on channel without subscribers and with presence state set with presence/data endpoint" status="undefined" time="0.000932504">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence on &#39;test-channel&#39; channel with presence state" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step there is no active clients" type="undefined"></error>
     </testcase>
-    <testcase name="Check active clients on channel without subscribers but with presence state set with presence/heartbeat endpoint" status="undefined" time="0.001774083">
+    <testcase name="Check active clients on channel without subscribers but with presence state set with presence/heartbeat endpoint" status="undefined" time="0.00094305">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence on &#39;test-channel&#39; channel with presence state" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
@@ -195,158 +195,158 @@
       <error message="Step state associated with active clients" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Get presence state" tests="2" skipped="0" failures="0" errors="2" time="0.008932681">
-    <testcase name="Get presence state which has been set on channel using presence/data endpoint" status="undefined" time="0.002342932">
+  <testsuite name="Get presence state" tests="2" skipped="0" failures="0" errors="2" time="0.003247133">
+    <testcase name="Get presence state which has been set on channel using presence/data endpoint" status="undefined" time="0.001237082">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence state for &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step response contains state" type="undefined"></error>
     </testcase>
-    <testcase name="Get presence state which has been set on channel using presence/heartbeat endpoint" status="undefined" time="0.001854994">
+    <testcase name="Get presence state which has been set on channel using presence/heartbeat endpoint" status="undefined" time="0.000919344">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch presence state for &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step response contains state" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Grant an access token" tests="1" skipped="0" failures="0" errors="0" time="0.006006793">
-    <testcase name="Attempt to grant an access token when ttl provided exceeds the max ttl configured (use default max 43200 for the test)" status="passed" time="0.006006793"></testcase>
+  <testsuite name="Grant an access token" tests="1" skipped="0" failures="0" errors="0" time="0.005486923">
+    <testcase name="Attempt to grant an access token when ttl provided exceeds the max ttl configured (use default max 43200 for the test)" status="passed" time="0.005486923"></testcase>
   </testsuite>
-  <testsuite name="History" tests="3" skipped="0" failures="0" errors="3" time="0.012529379">
-    <testcase name="Fetching message history" status="undefined" time="0.002587828">
+  <testsuite name="History" tests="3" skipped="0" failures="0" errors="3" time="0.006676335">
+    <testcase name="Fetching message history" status="undefined" time="0.002164749">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch message history for single channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step the response contains pagination info" type="undefined"></error>
     </testcase>
-    <testcase name="Fetching message history for multiple channels" status="undefined" time="0.001324356">
+    <testcase name="Fetching message history for multiple channels" status="undefined" time="0.000940335">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch message history for multiple channels" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Fetching message history with message actions" status="undefined" time="0.00125712">
+    <testcase name="Fetching message history with message actions" status="undefined" time="0.001098579">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch message history with message actions" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="History for VSP" tests="3" skipped="0" failures="0" errors="3" time="0.006776496">
-    <testcase name="Client can fetch history with message types" status="undefined" time="0.001381983">
+  <testsuite name="History for VSP" tests="3" skipped="0" failures="0" errors="3" time="0.005389057">
+    <testcase name="Client can fetch history with message types" status="undefined" time="0.001126038">
       <error message="Step the demo keyset with enabled storage" type="undefined"></error>
       <error message="Step I fetch message history with messageType for &#39;simple-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step history response contains messages with &#39;0&#39; and &#39;4&#39; message types" type="undefined"></error>
     </testcase>
-    <testcase name="Client can fetch history with customMessageType" status="undefined" time="0.001415556">
+    <testcase name="Client can fetch history with customMessageType" status="undefined" time="0.001087311">
       <error message="Step the demo keyset with enabled storage" type="undefined"></error>
       <error message="Step I fetch message history with customMessageType for &#39;some-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step history response contains messages with &#39;custom-message-type&#39; and &#39;user-custom-message-type&#39; types" type="undefined"></error>
     </testcase>
-    <testcase name="Client can fetch history without customMessageType enabled by default" status="undefined" time="0.001290823">
+    <testcase name="Client can fetch history without customMessageType enabled by default" status="undefined" time="0.000946784">
       <error message="Step the demo keyset with enabled storage" type="undefined"></error>
       <error message="Step I fetch message history with &#39;include_custom_message_type&#39; set to &#39;false&#39; for &#39;some-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step history response contains messages without customMessageType" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Message Actions" tests="5" skipped="0" failures="0" errors="5" time="0.0160021">
-    <testcase name="Adding a message action" status="undefined" time="0.00144049">
+  <testsuite name="Message Actions" tests="5" skipped="0" failures="0" errors="5" time="0.012637014">
+    <testcase name="Adding a message action" status="undefined" time="0.000983409">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add a message action" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Failing to add a message action" status="undefined" time="0.001762952">
+    <testcase name="Failing to add a message action" status="undefined" time="0.00201647">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add a message action" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Fetching message actions with pagination" status="undefined" time="0.002684799">
+    <testcase name="Fetching message actions with pagination" status="undefined" time="0.001620357">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I fetch message actions" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
       <error message="Step the response contains pagination info" type="undefined"></error>
     </testcase>
-    <testcase name="Deleting a message action" status="undefined" time="0.001438185">
+    <testcase name="Deleting a message action" status="undefined" time="0.000983899">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I delete a message action" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Failing to delete a message action" status="undefined" time="0.001268531">
+    <testcase name="Failing to delete a message action" status="undefined" time="0.000900065">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I delete a message action" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Message encryption" tests="2" skipped="0" failures="0" errors="2" time="0.004741195">
-    <testcase name="Receiving an encrypted message with correct crypto key" status="undefined" time="0.0018007">
+  <testsuite name="Message encryption" tests="2" skipped="0" failures="0" errors="2" time="0.003639471">
+    <testcase name="Receiving an encrypted message with correct crypto key" status="undefined" time="0.001533809">
       <error message="Step the crypto keyset" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
     </testcase>
-    <testcase name="Receiving an encrypted message with invalid crypto key" status="undefined" time="0.001265045">
+    <testcase name="Receiving an encrypted message with invalid crypto key" status="undefined" time="0.000892115">
       <error message="Step the invalid-crypto keyset" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step an error is thrown" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Objects V2 Channel metadata" tests="6" skipped="0" failures="0" errors="6" time="0.018161543">
-    <testcase name="Get a channel metadata for id" status="undefined" time="0.00136932">
+  <testsuite name="Objects V2 Channel metadata" tests="6" skipped="0" failures="0" errors="6" time="0.019848467">
+    <testcase name="Get a channel metadata for id" status="undefined" time="0.000979644">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
       <error message="Step I get the channel metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the channel metadata for &#39;Chat&#39; channel" type="undefined"></error>
     </testcase>
-    <testcase name="Get a channel with custom metadata" status="undefined" time="0.001601331">
+    <testcase name="Get a channel with custom metadata" status="undefined" time="0.001070828">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;DM&#39; channel" type="undefined"></error>
       <error message="Step I get the channel metadata with custom" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the channel metadata for &#39;DM&#39; channel" type="undefined"></error>
     </testcase>
-    <testcase name="Set a channel metadata" status="undefined" time="0.001834476">
+    <testcase name="Set a channel metadata" status="undefined" time="0.00227426">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the data for &#39;Chat&#39; channel" type="undefined"></error>
       <error message="Step I set the channel metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the channel metadata for &#39;Chat&#39; channel contains updated" type="undefined"></error>
     </testcase>
-    <testcase name="Remove a channel metadata for id" status="undefined" time="0.001309628">
+    <testcase name="Remove a channel metadata for id" status="undefined" time="0.000932814">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
       <error message="Step I remove the channel metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Get all channel metadata" status="undefined" time="0.001299629">
+    <testcase name="Get all channel metadata" status="undefined" time="0.001036116">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step I get all channel metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;Chat&#39; and &#39;Patient&#39; channel metadata" type="undefined"></error>
     </testcase>
-    <testcase name="Get all channel metadata with custom" status="undefined" time="0.001333363">
+    <testcase name="Get all channel metadata with custom" status="undefined" time="0.001050688">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step I get all channel metadata with custom" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;DM&#39; and &#39;VipChat&#39; channel metadata" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Objects V2 Members" tests="6" skipped="0" failures="0" errors="6" time="0.01819226">
-    <testcase name="Get members for a channel" status="undefined" time="0.001325467">
+  <testsuite name="Objects V2 Members" tests="6" skipped="0" failures="0" errors="6" time="0.014468132">
+    <testcase name="Get members for a channel" status="undefined" time="0.001102033">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
       <error message="Step I get the channel members" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;AmeliaMember&#39; and &#39;EvaMember&#39; members" type="undefined"></error>
     </testcase>
-    <testcase name="Get members for VipChat channel with custom and UUID with custom" status="undefined" time="0.002887226">
+    <testcase name="Get members for VipChat channel with custom and UUID with custom" status="undefined" time="0.002320788">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;VipChat&#39; channel" type="undefined"></error>
       <error message="Step I get the channel members including custom and UUID custom information" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;OliverMember&#39; and &#39;PeterMember&#39; members" type="undefined"></error>
     </testcase>
-    <testcase name="Set member for a channel" status="undefined" time="0.001366202">
+    <testcase name="Set member for a channel" status="undefined" time="0.001041123">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the data for &#39;AmeliaMember&#39; member" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
@@ -354,7 +354,7 @@
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;AmeliaMember&#39; member" type="undefined"></error>
     </testcase>
-    <testcase name="Set member with custom for a channel and UUID with custom" status="undefined" time="0.00154083">
+    <testcase name="Set member with custom for a channel and UUID with custom" status="undefined" time="0.000974185">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the data for &#39;PeterMember&#39; member" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
@@ -362,14 +362,14 @@
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;PeterMember&#39; member" type="undefined"></error>
     </testcase>
-    <testcase name="Remove member for a channel" status="undefined" time="0.001371441">
+    <testcase name="Remove member for a channel" status="undefined" time="0.00099111">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Chat&#39; channel" type="undefined"></error>
       <error message="Step the data for &#39;AmeliaMember&#39; member that we want to remove" type="undefined"></error>
       <error message="Step I remove a channel member" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Manage members for a channel" status="undefined" time="0.001363016">
+    <testcase name="Manage members for a channel" status="undefined" time="0.001037619">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the data for &#39;PeterMember&#39; member" type="undefined"></error>
       <error message="Step the data for &#39;AmeliaMember&#39; member that we want to remove" type="undefined"></error>
@@ -380,29 +380,29 @@
       <error message="Step the response does not contain list with &#39;AmeliaMember&#39; member" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Objects V2 Memberships" tests="8" skipped="0" failures="0" errors="8" time="0.02568444">
-    <testcase name="Get memberships for UUID" status="undefined" time="0.00134295">
+  <testsuite name="Objects V2 Memberships" tests="8" skipped="0" failures="0" errors="8" time="0.019630135">
+    <testcase name="Get memberships for UUID" status="undefined" time="0.000988476">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I get the memberships" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;ChatMembership&#39; and &#39;PatientMembership&#39; memberships" type="undefined"></error>
     </testcase>
-    <testcase name="Get memberships for current user" status="undefined" time="0.002126218">
+    <testcase name="Get memberships for current user" status="undefined" time="0.001734185">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step current user is &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I get the memberships for current user" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;ChatMembership&#39; and &#39;PatientMembership&#39; memberships" type="undefined"></error>
     </testcase>
-    <testcase name="Get memberships for UUID with custom and channel custom" status="undefined" time="0.00137532">
+    <testcase name="Get memberships for UUID with custom and channel custom" status="undefined" time="0.001088733">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Bob&#39; persona" type="undefined"></error>
       <error message="Step I get the memberships including custom and channel custom information" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;VipChatMembership&#39; and &#39;DMMembership&#39; memberships" type="undefined"></error>
     </testcase>
-    <testcase name="Set membership" status="undefined" time="0.001314517">
+    <testcase name="Set membership" status="undefined" time="0.000998751">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step the data for &#39;ChatMembership&#39; membership" type="undefined"></error>
@@ -410,7 +410,7 @@
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;ChatMembership&#39; membership" type="undefined"></error>
     </testcase>
-    <testcase name="Set membership for current user" status="undefined" time="0.001270415">
+    <testcase name="Set membership for current user" status="undefined" time="0.000989538">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step current user is &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step the data for &#39;ChatMembership&#39; membership" type="undefined"></error>
@@ -418,21 +418,21 @@
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;ChatMembership&#39; membership" type="undefined"></error>
     </testcase>
-    <testcase name="Remove membership" status="undefined" time="0.001248524">
+    <testcase name="Remove membership" status="undefined" time="0.001001075">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step the data for &#39;ChatMembership&#39; membership" type="undefined"></error>
       <error message="Step I remove the membership" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Remove membership for current user" status="undefined" time="0.001118494">
+    <testcase name="Remove membership for current user" status="undefined" time="0.000893646">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step current user is &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step the data for &#39;ChatMembership&#39; membership that we want to remove" type="undefined"></error>
       <error message="Step I remove the membership for current user" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Manage memberships for a UUID" status="undefined" time="0.003383169">
+    <testcase name="Manage memberships for a UUID" status="undefined" time="0.001996801">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step the data for &#39;ChatMembership&#39; membership" type="undefined"></error>
@@ -443,69 +443,69 @@
       <error message="Step the response does not contain list with &#39;PatientMembership&#39; membership" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Objects V2 UUID metadata" tests="7" skipped="0" failures="0" errors="7" time="0.020108427">
-    <testcase name="Get a UUID metadata for id" status="undefined" time="0.001243685">
+  <testsuite name="Objects V2 UUID metadata" tests="7" skipped="0" failures="0" errors="7" time="0.015479721">
+    <testcase name="Get a UUID metadata for id" status="undefined" time="0.000955597">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I get the UUID metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the UUID metadata for &#39;Alice&#39; persona" type="undefined"></error>
     </testcase>
-    <testcase name="Get a UUID with custom metadata, id stored in config" status="undefined" time="0.001327551">
+    <testcase name="Get a UUID with custom metadata, id stored in config" status="undefined" time="0.000979363">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step current user is &#39;Bob&#39; persona" type="undefined"></error>
       <error message="Step I get the UUID metadata with custom for current user" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the UUID metadata for &#39;Bob&#39; persona" type="undefined"></error>
     </testcase>
-    <testcase name="Set a UUID metadata" status="undefined" time="0.001269905">
+    <testcase name="Set a UUID metadata" status="undefined" time="0.001021245">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the data for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I set the UUID metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the UUID metadata for &#39;Alice&#39; persona contains updated" type="undefined"></error>
     </testcase>
-    <testcase name="Remove a UUID metadata for id" status="undefined" time="0.00121377">
+    <testcase name="Remove a UUID metadata for id" status="undefined" time="0.000962348">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step the id for &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I remove the UUID metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Remove a UUID metadata, id stored in config" status="undefined" time="0.001164188">
+    <testcase name="Remove a UUID metadata, id stored in config" status="undefined" time="0.000865315">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step current user is &#39;Alice&#39; persona" type="undefined"></error>
       <error message="Step I remove the UUID metadata for current user" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Get all UUID metadata" status="undefined" time="0.002814042">
+    <testcase name="Get all UUID metadata" status="undefined" time="0.000973254">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step I get all UUID metadata" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;Alice&#39; and &#39;James&#39; UUID metadata" type="undefined"></error>
     </testcase>
-    <testcase name="Get all UUID metadata with custom" status="undefined" time="0.00128907">
+    <testcase name="Get all UUID metadata with custom" status="undefined" time="0.001783497">
       <error message="Step I have a keyset with Objects V2 enabled" type="undefined"></error>
       <error message="Step I get all UUID metadata with custom" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
       <error message="Step the response contains list with &#39;Bob&#39; and &#39;Lisa&#39; UUID metadata" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Presence Event Engine" tests="7" skipped="0" failures="0" errors="7" time="0.021691775">
-    <testcase name="Successfully joined a few channels" status="undefined" time="0.001658808">
+  <testsuite name="Presence Event Engine" tests="7" skipped="0" failures="0" errors="7" time="0.01816639">
+    <testcase name="Successfully joined a few channels" status="undefined" time="0.001283191">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels" type="undefined"></error>
       <error message="Step I wait &#39;3&#39; seconds" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully joined a few channels with presence" status="undefined" time="0.001459467">
+    <testcase name="Successfully joined a few channels with presence" status="undefined" time="0.001215951">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
       <error message="Step I wait for getting Presence joined events" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Recovery from one unexpected error along the way" status="undefined" time="0.001515281">
+    <testcase name="Recovery from one unexpected error along the way" status="undefined" time="0.001314697">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
@@ -513,7 +513,7 @@
       <error message="Step I wait for getting Presence joined events" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Complete handshake failure" status="undefined" time="0.001524107">
+    <testcase name="Complete handshake failure" status="undefined" time="0.001144235">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
@@ -521,7 +521,7 @@
       <error message="Step I receive an error in my heartbeat response" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Joining and leaving channels" status="undefined" time="0.003771842">
+    <testcase name="Joining and leaving channels" status="undefined" time="0.001187859">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;20&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
@@ -530,13 +530,13 @@
       <error message="Step I wait &#39;3&#39; seconds" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Joining a few channels with heartbeat interval set to 0" status="undefined" time="0.001309808">
+    <testcase name="Joining a few channels with heartbeat interval set to 0" status="undefined" time="0.00194856">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;0&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels" type="undefined"></error>
       <error message="Step I don&#39;t observe any Events and Invocations of the Presence EE" type="undefined"></error>
     </testcase>
-    <testcase name="Leaving channels while sending out leave requests is disabled" status="undefined" time="0.001569282">
+    <testcase name="Leaving channels while sending out leave requests is disabled" status="undefined" time="0.00123495">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;true&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
@@ -545,22 +545,22 @@
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Presence Event Engine" tests="7" skipped="0" failures="0" errors="7" time="0.066695942">
-    <testcase name="Successfully joined a few channels" status="undefined" time="0.006982027">
+  <testsuite name="Presence Event Engine" tests="7" skipped="0" failures="0" errors="7" time="0.016843189">
+    <testcase name="Successfully joined a few channels" status="undefined" time="0.000994284">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels" type="undefined"></error>
       <error message="Step I wait &#39;3&#39; seconds" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Successfully joined a few channels with presence" status="undefined" time="0.004295818">
+    <testcase name="Successfully joined a few channels with presence" status="undefined" time="0.001068042">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
       <error message="Step I wait for getting Presence joined events" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Recovery from one unexpected error along the way" status="undefined" time="0.004017099">
+    <testcase name="Recovery from one unexpected error along the way" status="undefined" time="0.001009276">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
@@ -568,7 +568,7 @@
       <error message="Step I wait for getting Presence joined events" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Complete handshake failure" status="undefined" time="0.010035163">
+    <testcase name="Complete handshake failure" status="undefined" time="0.001017008">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step a linear reconnection policy with 3 retries" type="undefined"></error>
@@ -576,7 +576,7 @@
       <error message="Step I receive an error in my heartbeat response" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Joining and leaving channels" status="undefined" time="0.003421398">
+    <testcase name="Joining and leaving channels" status="undefined" time="0.002339145">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;20&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
@@ -585,13 +585,13 @@
       <error message="Step I wait &#39;3&#39; seconds" type="undefined"></error>
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
-    <testcase name="Joining a few channels with heartbeat interval set to 0" status="undefined" time="0.005659088">
+    <testcase name="Joining a few channels with heartbeat interval set to 0" status="undefined" time="0.000956789">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;0&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels" type="undefined"></error>
       <error message="Step I don&#39;t observe any Events and Invocations of the Presence EE" type="undefined"></error>
     </testcase>
-    <testcase name="Leaving channels while sending out leave requests is disabled" status="undefined" time="0.004449874">
+    <testcase name="Leaving channels while sending out leave requests is disabled" status="undefined" time="0.001003468">
       <error message="Step the demo keyset with Presence EE enabled" type="undefined"></error>
       <error message="Step heartbeatInterval set to &#39;1&#39;, timeout set to &#39;60&#39; and suppressLeaveEvents set to &#39;true&#39;" type="undefined"></error>
       <error message="Step I join &#39;first&#39;, &#39;second&#39;, &#39;third&#39; channels with presence" type="undefined"></error>
@@ -600,335 +600,335 @@
       <error message="Step I observe the following Events and Invocations of the Presence EE:" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Publish a message" tests="13" skipped="0" failures="0" errors="13" time="0.043907754">
-    <testcase name="Publish string success" status="undefined" time="0.001376613">
+  <testsuite name="Publish a message" tests="13" skipped="0" failures="0" errors="13" time="0.037313283">
+    <testcase name="Publish string success" status="undefined" time="0.001055335">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;tm+Jp@%X=JJgu!7$gHWpa0ee4S;8DZ=zCc3%&#39; string as message to &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish dictionary with compression success" status="undefined" time="0.001292907">
+    <testcase name="Publish dictionary with compression success" status="undefined" time="0.000964221">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;{&#34;pubnub&#34;:&#34;message is here&#34;}&#39; dictionary as message to &#39;@Bm4=#%@X*oZ6Df&#39; channel with compression" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish dictionary as POST body success" status="undefined" time="0.001764465">
+    <testcase name="Publish dictionary as POST body success" status="undefined" time="0.001176773">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;{&#34;pubnub&#34;:&#34;message is here&#34;}&#39; dictionary as message to &#39;test-channel&#39; channel as POST body" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish number success" status="undefined" time="0.001735862">
+    <testcase name="Publish number success" status="undefined" time="0.001782606">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;2010&#39; number as message to &#39;test_channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish array success" status="undefined" time="0.001275953">
+    <testcase name="Publish array success" status="undefined" time="0.002530428">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;[&#34;pubnub&#34;,&#34;message is here&#34;]&#39; array as message to &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish dictionary success" status="undefined" time="0.003646068">
+    <testcase name="Publish dictionary success" status="undefined" time="0.000948558">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;{&#34;pubnub&#34;:&#34;message is here&#34;}&#39; dictionary as message to &#39;test+channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message with meta success" status="undefined" time="0.001411741">
+    <testcase name="Publish message with meta success" status="undefined" time="0.001065279">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;hello meta&#39; string as message to &#39;test-channel&#39; channel with &#39;meta&#39; set to &#39;{&#34;payload&#34;:&#34;surprise&#34;}&#39;" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message with store success" status="undefined" time="0.001355393">
+    <testcase name="Publish message with store success" status="undefined" time="0.00140542">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;hello store&#39; string as message to &#39;test-channel&#39; channel with &#39;store&#39; set to &#39;0&#39;" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message with ttl success" status="undefined" time="0.001304448">
+    <testcase name="Publish message with ttl success" status="undefined" time="0.000978431">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;hello ttl&#39; string as message to &#39;test channel&#39; channel with &#39;ttl&#39; set to &#39;123&#39;" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when message payload is larger than 32 KiB" status="undefined" time="0.001288168">
+    <testcase name="Publish message fails when message payload is larger than 32 KiB" status="undefined" time="0.001001295">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish too long message to &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
       <error message="Step the error status code is 414" type="skipped"></error>
     </testcase>
-    <testcase name="Publish message with meta fails when meta isn&#39;t dictionary" status="undefined" time="0.001281656">
+    <testcase name="Publish message with meta fails when meta isn&#39;t dictionary" status="undefined" time="0.0011272">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish &#39;hello meta&#39; string as message to &#39;test-channel&#39; channel with &#39;meta&#39; set to &#39;string-value&#39;" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message with the wrong publish key fail" status="undefined" time="0.001228768">
+    <testcase name="Publish message with the wrong publish key fail" status="undefined" time="0.002915965">
       <error message="Step the wrong publish key" type="undefined"></error>
       <error message="Step I publish &#39;{&#34;pubnub&#34;:&#34;message&#34;}&#39; dictionary as message to &#39;test+channel&#39; channel" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
       <error message="Step the error status code is 400" type="skipped"></error>
     </testcase>
-    <testcase name="Publish message with the wrong subscribe key fail" status="undefined" time="0.003763737">
+    <testcase name="Publish message with the wrong subscribe key fail" status="undefined" time="0.001203733">
       <error message="Step the wrong subscribe key" type="undefined"></error>
       <error message="Step I publish &#39;{&#34;pubnub&#34;:&#34;message&#34;}&#39; dictionary as message to &#39;test!channel&#39; channel" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
       <error message="Step the error status code is 400" type="skipped"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Publish to Space" tests="8" skipped="0" failures="0" errors="8" time="0.025698414">
-    <testcase name="Publish message success" status="undefined" time="0.001561669">
+  <testsuite name="Publish to Space" tests="8" skipped="0" failures="0" errors="8" time="0.019449228">
+    <testcase name="Publish message success" status="undefined" time="0.001085919">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;test_step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type is too short" status="undefined" time="0.001439491">
+    <testcase name="Publish message fails when type is too short" status="undefined" time="0.000924322">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;ts&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type is too long" status="undefined" time="0.001247023">
+    <testcase name="Publish message fails when type is too long" status="undefined" time="0.000914838">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;this-is-really-long-message-type-to-be-used-with-publish&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type starts with reserved &#39;pn-&#39; (hyphen) string" status="undefined" time="0.001710466">
+    <testcase name="Publish message fails when type starts with reserved &#39;pn-&#39; (hyphen) string" status="undefined" time="0.001236932">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;pn-test-step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type starts with reserved &#39;pn_&#39; (underscore) string" status="undefined" time="0.00116568">
+    <testcase name="Publish message fails when type starts with reserved &#39;pn_&#39; (underscore) string" status="undefined" time="0.000876791">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;pn_test-step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type starts with not allowed &#39;-&#39; (hyphen) character" status="undefined" time="0.00156174">
+    <testcase name="Publish message fails when type starts with not allowed &#39;-&#39; (hyphen) character" status="undefined" time="0.001069746">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;-test-step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type starts with not allowed &#39;_&#39; (underscore) character" status="undefined" time="0.002968817">
+    <testcase name="Publish message fails when type starts with not allowed &#39;_&#39; (underscore) character" status="undefined" time="0.000873908">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;_test-step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Publish message fails when type contains not allowed characters" status="undefined" time="0.001212477">
+    <testcase name="Publish message fails when type contains not allowed characters" status="undefined" time="0.000911333">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I publish message with &#39;test:step&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Push Notifications" tests="13" skipped="0" failures="0" errors="13" time="0.03105028">
-    <testcase name="Listing push channels for GCM gateway" status="undefined" time="0.001177324">
+  <testsuite name="Push Notifications" tests="13" skipped="0" failures="0" errors="13" time="0.026990717">
+    <testcase name="Listing push channels for GCM gateway" status="undefined" time="0.000908728">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I list GCM push channels" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Listing push channels for APNS2 without topic" status="undefined" time="0.000164426">
+    <testcase name="Listing push channels for APNS2 without topic" status="undefined" time="0.000103142">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I list APNS2 push channels" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Listing push channels for APNS2" status="undefined" time="0.001039706">
+    <testcase name="Listing push channels for APNS2" status="undefined" time="0.000933054">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I list APNS2 push channels with topic" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Adding push channels for GCM" status="undefined" time="0.001101831">
+    <testcase name="Adding push channels for GCM" status="undefined" time="0.002964918">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add GCM push channels" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Adding push channels for FCM" status="undefined" time="0.001092304">
+    <testcase name="Adding push channels for FCM" status="undefined" time="0.000955657">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add FCM push channels" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Adding push channels for APNS2 without topic" status="undefined" time="0.001034686">
+    <testcase name="Adding push channels for APNS2 without topic" status="undefined" time="0.000100578">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add APNS2 push channels" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Adding push channels for APNS2" status="undefined" time="0.00112255">
+    <testcase name="Adding push channels for APNS2" status="undefined" time="0.000948778">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I add APNS2 push channels with topic" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing push channels for GCM" status="undefined" time="0.001055074">
+    <testcase name="Removing push channels for GCM" status="undefined" time="0.000976057">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove GCM push channels" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing push channels for APNS2 without topic" status="undefined" time="0.000130393">
+    <testcase name="Removing push channels for APNS2 without topic" status="undefined" time="0.000100648">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove APNS2 push channels" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing push channels for APNS2" status="undefined" time="0.001103315">
+    <testcase name="Removing push channels for APNS2" status="undefined" time="0.000866176">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove APNS2 push channels with topic" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing device for GCM" status="undefined" time="0.001100801">
+    <testcase name="Removing device for GCM" status="undefined" time="0.002950556">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove GCM device" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing device for APNS2 without topic" status="undefined" time="0.000118731">
+    <testcase name="Removing device for APNS2 without topic" status="undefined" time="0.000090424">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove APNS2 device" type="undefined"></error>
       <error message="Step I receive error response" type="undefined"></error>
     </testcase>
-    <testcase name="Removing device for APNS2" status="undefined" time="0.001014769">
+    <testcase name="Removing device for APNS2" status="undefined" time="0.000892674">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I remove APNS2 device with topic" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Revoke an access token" tests="4" skipped="0" failures="0" errors="0" time="0.020304953">
-    <testcase name="Revoke existing valid token" status="passed" time="0.004468299"></testcase>
-    <testcase name="Revoke invalid token" status="passed" time="0.00377094"></testcase>
-    <testcase name="Revoke a token while it is disabled on a server" status="passed" time="0.004364345"></testcase>
-    <testcase name="Revoke a token with characters that require url encoding" status="passed" time="0.003713724"></testcase>
+  <testsuite name="Revoke an access token" tests="4" skipped="0" failures="0" errors="0" time="0.01646316">
+    <testcase name="Revoke existing valid token" status="passed" time="0.002608312"></testcase>
+    <testcase name="Revoke invalid token" status="passed" time="0.004096374"></testcase>
+    <testcase name="Revoke a token while it is disabled on a server" status="passed" time="0.002866061"></testcase>
+    <testcase name="Revoke a token with characters that require url encoding" status="passed" time="0.00477317"></testcase>
   </testsuite>
-  <testsuite name="Send a file to Space" tests="3" skipped="0" failures="0" errors="3" time="0.009498644">
-    <testcase name="Send a file success" status="undefined" time="0.001402401">
+  <testsuite name="Send a file to Space" tests="3" skipped="0" failures="0" errors="3" time="0.008631524">
+    <testcase name="Send a file success" status="undefined" time="0.000989318">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a file with &#39;test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a file fails when message type is too short, shorten than 3 characters" status="undefined" time="0.002221406">
+    <testcase name="Send a file fails when message type is too short, shorten than 3 characters" status="undefined" time="0.002246409">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a file with &#39;ts&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a file fails when message type is too long, longer than 50 characters" status="undefined" time="0.001358547">
+    <testcase name="Send a file fails when message type is too long, longer than 50 characters" status="undefined" time="0.001023828">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a file with &#39;this-is-really-long-message-type-to-be-used-with-publish&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Send a signal to Space" tests="8" skipped="0" failures="0" errors="8" time="0.028084417">
-    <testcase name="Send a signal success" status="undefined" time="0.00124615">
+  <testsuite name="Send a signal to Space" tests="8" skipped="0" failures="0" errors="8" time="0.021951615">
+    <testcase name="Send a signal success" status="undefined" time="0.00103887">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive a successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type is too short" status="undefined" time="0.001200165">
+    <testcase name="Send a signal fails when type is too short" status="undefined" time="0.001032742">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;ts&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type is too long" status="undefined" time="0.001250756">
+    <testcase name="Send a signal fails when type is too long" status="undefined" time="0.001287017">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;this-is-really-long-message-type-to-be-used-with-publish&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type starts with reserved &#39;pn-&#39; (hyphen) string" status="undefined" time="0.001249835">
+    <testcase name="Send a signal fails when type starts with reserved &#39;pn-&#39; (hyphen) string" status="undefined" time="0.001008956">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;pn-test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type starts with reserved &#39;pn_&#39; (underscore) string" status="undefined" time="0.001157595">
+    <testcase name="Send a signal fails when type starts with reserved &#39;pn_&#39; (underscore) string" status="undefined" time="0.000981285">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;pn_test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type starts with not allowed &#39;-&#39; (hyphen) character" status="undefined" time="0.001225191">
+    <testcase name="Send a signal fails when type starts with not allowed &#39;-&#39; (hyphen) character" status="undefined" time="0.002860734">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;-test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type starts with not allowed &#39;_&#39; (underscore) character" status="undefined" time="0.001594711">
+    <testcase name="Send a signal fails when type starts with not allowed &#39;_&#39; (underscore) character" status="undefined" time="0.001417608">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;_test_message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
-    <testcase name="Send a signal fails when type contains not allowed characters" status="undefined" time="0.004344561">
+    <testcase name="Send a signal fails when type contains not allowed characters" status="undefined" time="0.002982433">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal with &#39;test:message_type&#39; customMessageType" type="undefined"></error>
       <error message="Step I receive an error response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Set presence state" tests="2" skipped="0" failures="0" errors="2" time="0.01111178">
-    <testcase name="Set presence state on channel using presence/data endpoint" status="undefined" time="0.001667284">
+  <testsuite name="Set presence state" tests="2" skipped="0" failures="0" errors="2" time="0.004598113">
+    <testcase name="Set presence state on channel using presence/data endpoint" status="undefined" time="0.002452923">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I set state on &#39;test-channel&#39; channel with withHeartbeat set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Set presence state on channel using presence/heartbeat endpoint" status="undefined" time="0.006440281">
+    <testcase name="Set presence state on channel using presence/heartbeat endpoint" status="undefined" time="0.00097706">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I set state on &#39;test-channel&#39; channel with withHeartbeat set to &#39;true&#39;" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Signal" tests="1" skipped="0" failures="0" errors="1" time="0.001317922">
-    <testcase name="Sending a signal" status="undefined" time="0.001317922">
+  <testsuite name="Signal" tests="1" skipped="0" failures="0" errors="1" time="0.001083536">
+    <testcase name="Sending a signal" status="undefined" time="0.001083536">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I send a signal" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Signal user presence" tests="3" skipped="0" failures="0" errors="3" time="0.029754396">
-    <testcase name="Heartbeat call for channel without &#39;state&#39; query parameter when state not set" status="undefined" time="0.001793728">
+  <testsuite name="Signal user presence" tests="3" skipped="0" failures="0" errors="3" time="0.007385619">
+    <testcase name="Heartbeat call for channel without &#39;state&#39; query parameter when state not set" status="undefined" time="0.000962488">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I call heartbeat for &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Heartbeat call for channel with &#39;state&#39; query parameter when state is set with presence/data endpoint" status="undefined" time="0.013047992">
+    <testcase name="Heartbeat call for channel with &#39;state&#39; query parameter when state is set with presence/data endpoint" status="undefined" time="0.002404903">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step presence state set for &#39;test-channel&#39; channel with withHeartbeat set to &#39;true&#39;" type="undefined"></error>
       <error message="Step I call heartbeat for &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
-    <testcase name="Heartbeat call for channel with &#39;state&#39; query parameter when state is set with presence/heartbeat endpoint" status="undefined" time="0.002172637">
+    <testcase name="Heartbeat call for channel with &#39;state&#39; query parameter when state is set with presence/heartbeat endpoint" status="undefined" time="0.000945262">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step presence state set for &#39;test-channel&#39; channel with withHeartbeat set to &#39;false&#39;" type="undefined"></error>
       <error message="Step I call heartbeat for &#39;test-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Subscribe Loop" tests="1" skipped="0" failures="0" errors="1" time="0.00235806">
-    <testcase name="subscribe and recieve a published message" status="undefined" time="0.00235806">
+  <testsuite name="Subscribe Loop" tests="1" skipped="0" failures="0" errors="1" time="0.001091238">
+    <testcase name="subscribe and recieve a published message" status="undefined" time="0.001091238">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Subscribe Loop auto-retry with access denied" tests="7" skipped="0" failures="0" errors="7" time="0.021150144">
-    <testcase name="don&#39;t auto-retry without auth key" status="undefined" time="0.002103917">
+  <testsuite name="Subscribe Loop auto-retry with access denied" tests="7" skipped="0" failures="0" errors="7" time="0.01694541">
+    <testcase name="don&#39;t auto-retry without auth key" status="undefined" time="0.001221269">
       <error message="Step no auth key" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with invalid PAMv2 auth key" status="undefined" time="0.001203941">
+    <testcase name="don&#39;t auto-retry with invalid PAMv2 auth key" status="undefined" time="0.001108784">
       <error message="Step auth key" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with invalid PAMv3 token" status="undefined" time="0.001264655">
+    <testcase name="don&#39;t auto-retry with invalid PAMv3 token" status="undefined" time="0.001018109">
       <error message="Step token" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with invalid secret key" status="undefined" time="0.001196999">
+    <testcase name="don&#39;t auto-retry with invalid secret key" status="undefined" time="0.000998602">
       <error message="Step secret key" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with PAMv2 auth key permissions reset after subscribe" status="undefined" time="0.001360343">
+    <testcase name="don&#39;t auto-retry with PAMv2 auth key permissions reset after subscribe" status="undefined" time="0.002621822">
       <error message="Step auth key" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with PAMv3 token revoked after subscribe" status="undefined" time="0.001212899">
+    <testcase name="don&#39;t auto-retry with PAMv3 token revoked after subscribe" status="undefined" time="0.001071719">
       <error message="Step token" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
       <error message="Step I receive access denied status" type="undefined"></error>
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
-    <testcase name="don&#39;t auto-retry with secret key invalidated after subscribe" status="undefined" time="0.001602173">
+    <testcase name="don&#39;t auto-retry with secret key invalidated after subscribe" status="undefined" time="0.001158656">
       <error message="Step secret key" type="undefined"></error>
       <error message="Step I subscribe" type="undefined"></error>
       <error message="Step I receive the message in my subscribe response" type="undefined"></error>
@@ -936,16 +936,16 @@
       <error message="Step I don&#39;t auto-retry subscribe" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Subscribe for VSP" tests="1" skipped="0" failures="0" errors="1" time="0.001211967">
-    <testcase name="Client can subscribe and receive messages with types" status="undefined" time="0.001211967">
+  <testsuite name="Subscribe for VSP" tests="1" skipped="0" failures="0" errors="1" time="0.001337309">
+    <testcase name="Client can subscribe and receive messages with types" status="undefined" time="0.001337309">
       <error message="Step the demo keyset" type="undefined"></error>
       <error message="Step I subscribe to &#39;some-channel&#39; channel" type="undefined"></error>
       <error message="Step I receive 2 messages in my subscribe response" type="undefined"></error>
       <error message="Step response contains messages with &#39;custom-message-type&#39; and &#39;user-custom-message-type&#39; types" type="undefined"></error>
     </testcase>
   </testsuite>
-  <testsuite name="Time" tests="1" skipped="0" failures="0" errors="1" time="0.001068689">
-    <testcase name="Getting PubNub time" status="undefined" time="0.001068689">
+  <testsuite name="Time" tests="1" skipped="0" failures="0" errors="1" time="0.000949528">
+    <testcase name="Getting PubNub time" status="undefined" time="0.000949528">
       <error message="Step I request current time" type="undefined"></error>
       <error message="Step I receive successful response" type="undefined"></error>
     </testcase>
