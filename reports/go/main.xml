@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="" tests="9" skipped="0" failures="0" errors="0" time="0.033786328">
-  <testsuite name="Grant an access token" tests="6" skipped="0" failures="0" errors="0" time="0.028154332">
-    <testcase name="Grant an access token with all permissions on all resource types with authorized uuid" status="passed" time="0.007162701"></testcase>
-    <testcase name="Grant an access token without an authorized uuid" status="passed" time="0.003334592"></testcase>
-    <testcase name="Grant an access token successfully with an authorized uuid" status="passed" time="0.003493035"></testcase>
-    <testcase name="Attempt to grant an access token with all permissions empty or false and expect a server error" status="passed" time="0.003917631"></testcase>
-    <testcase name="Attempt to grant an access token with a regular expression containing a syntax error and expect a server error" status="passed" time="0.003956297"></testcase>
-    <testcase name="Attempt to grant an access token with a regular expression containing capturing groups and expect a server error" status="passed" time="0.003391796"></testcase>
+<testsuites name="" tests="9" skipped="0" failures="0" errors="0" time="0.038400506">
+  <testsuite name="Grant an access token" tests="6" skipped="0" failures="0" errors="0" time="0.03141173">
+    <testcase name="Grant an access token with all permissions on all resource types with authorized uuid" status="passed" time="0.00760648"></testcase>
+    <testcase name="Grant an access token without an authorized uuid" status="passed" time="0.0032538"></testcase>
+    <testcase name="Grant an access token successfully with an authorized uuid" status="passed" time="0.003532381"></testcase>
+    <testcase name="Attempt to grant an access token with all permissions empty or false and expect a server error" status="passed" time="0.003904242"></testcase>
+    <testcase name="Attempt to grant an access token with a regular expression containing a syntax error and expect a server error" status="passed" time="0.003870421"></testcase>
+    <testcase name="Attempt to grant an access token with a regular expression containing capturing groups and expect a server error" status="passed" time="0.004446884"></testcase>
   </testsuite>
-  <testsuite name="Parse Access Token" tests="3" skipped="0" failures="0" errors="0" time="0.002672377">
-    <testcase name="Validate that a token containing authorized uuid can be parsed correctly" status="passed" time="0.000292882"></testcase>
-    <testcase name="Validate that a token containing uuid resource permissions can be parsed correctly" status="passed" time="0.000258381"></testcase>
-    <testcase name="Validate that a token containing uuid pattern permissions can be parsed correctly" status="passed" time="0.00070596"></testcase>
+  <testsuite name="Parse Access Token" tests="3" skipped="0" failures="0" errors="0" time="0.005670884">
+    <testcase name="Validate that a token containing authorized uuid can be parsed correctly" status="passed" time="0.000284481"></testcase>
+    <testcase name="Validate that a token containing uuid resource permissions can be parsed correctly" status="passed" time="0.000499565"></testcase>
+    <testcase name="Validate that a token containing uuid pattern permissions can be parsed correctly" status="passed" time="0.000333902"></testcase>
   </testsuite>
 </testsuites>
