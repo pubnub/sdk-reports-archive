@@ -1,12 +1,12 @@
-<testsuite name="happy-path_Legacy.Event Engine" tests="6" errors="0" failures="0" skipped="0" time="22.199845" timestamp="2026-11-23T13:14:36.466952" hostname="runnervmeozm8"><testcase classname="happy-path_Legacy.Event Engine" name="Successfully receive messages" status="passed" time="1.089442"><system-out>
+<testsuite name="happy-path_Legacy.Event Engine" tests="6" errors="0" failures="0" skipped="0" time="21.1234" timestamp="2026-12-17T15:53:40.299856" hostname="runnervm5g69j"><testcase classname="happy-path_Legacy.Event Engine" name="Successfully receive messages" status="passed" time="1.059791"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=simpleSubscribe
   Scenario: Successfully receive messages
-    Given the demo keyset with event engine enabled ... passed in 0.081s
+    Given the demo keyset with event engine enabled ... passed in 0.028s
     When I subscribe ... passed in 0.001s
-    Then I receive the message in my subscribe response ... passed in 1.007s
+    Then I receive the message in my subscribe response ... passed in 1.030s
     And I observe the following: ... passed in 0.001s
       | type       | name                    |
       | event      | SUBSCRIPTION_CHANGED    |
@@ -23,15 +23,15 @@
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Successfully restore subscribe" status="passed" time="1.017947"><system-out>
+</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Successfully restore subscribe" status="passed" time="1.009943"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=restoringSubscribe
   Scenario: Successfully restore subscribe
-    Given the demo keyset with event engine enabled ... passed in 0.013s
+    Given the demo keyset with event engine enabled ... passed in 0.005s
     When I subscribe with timetoken 12345678901234567 ... passed in 0.001s
-    Then I receive the message in my subscribe response ... passed in 1.003s
+    Then I receive the message in my subscribe response ... passed in 1.004s
     And I observe the following: ... passed in 0.001s
       | type       | name                    |
       | event      | SUBSCRIPTION_RESTORED   |
@@ -48,17 +48,17 @@
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Successfully restore subscribe with failures" status="passed" time="3.021111"><system-out>
+</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Successfully restore subscribe with failures" status="passed" time="3.011628"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=restoringSubscribeWithFailures @na=rust
   Scenario: Successfully restore subscribe with failures
-    Given the demo keyset with event engine enabled ... passed in 0.013s
+    Given the demo keyset with event engine enabled ... passed in 0.005s
     Given a linear reconnection policy with 3 retries ... passed in 0.000s
     When I subscribe with timetoken 12345678901234567 ... passed in 0.001s
-    Then I receive the message in my subscribe response ... passed in 3.007s
-    And I observe the following: ... passed in 0.000s
+    Then I receive the message in my subscribe response ... passed in 3.005s
+    And I observe the following: ... passed in 0.001s
       | type       | name                        |
       | event      | SUBSCRIPTION_RESTORED       |
       | invocation | HANDSHAKE                   |
@@ -77,17 +77,17 @@
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Complete handshake failure" status="passed" time="8.024391"><system-out>
+</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Complete handshake failure" status="passed" time="7.015425"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=subscribeHandshakeFailure @na=rust
   Scenario: Complete handshake failure
-    Given the demo keyset with event engine enabled ... passed in 0.013s
+    Given the demo keyset with event engine enabled ... passed in 0.005s
     Given a linear reconnection policy with 3 retries ... passed in 0.000s
     When I subscribe ... passed in 0.001s
-    Then I receive an error in my subscribe response ... passed in 8.010s
-    And I observe the following: ... passed in 0.000s
+    Then I receive an error in my subscribe response ... passed in 7.009s
+    And I observe the following: ... passed in 0.001s
       | type       | name                        |
       | event      | SUBSCRIPTION_CHANGED        |
       | invocation | HANDSHAKE                   |
@@ -110,16 +110,16 @@
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Handshake failure recovery" status="passed" time="6.025245"><system-out>
+</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Handshake failure recovery" status="passed" time="6.015156"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=subscribeHandshakeRecovery @na=rust
   Scenario: Handshake failure recovery
-    Given the demo keyset with event engine enabled ... passed in 0.013s
+    Given the demo keyset with event engine enabled ... passed in 0.005s
     Given a linear reconnection policy with 3 retries ... passed in 0.000s
     When I subscribe ... passed in 0.001s
-    Then I receive the message in my subscribe response ... passed in 6.011s
+    Then I receive the message in my subscribe response ... passed in 6.009s
     And I observe the following: ... passed in 0.001s
       | type       | name                        |
       | event      | SUBSCRIPTION_CHANGED        |
@@ -142,16 +142,16 @@
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Receiving failure recovery" status="passed" time="3.02171"><system-out>
+</system-out></testcase><testcase classname="happy-path_Legacy.Event Engine" name="Receiving failure recovery" status="passed" time="3.011456"><system-out>
 <![CDATA[
 @scenario.begin
 
   @contract=subscribeReceivingRecovery @na=rust
   Scenario: Receiving failure recovery
-    Given the demo keyset with event engine enabled ... passed in 0.013s
+    Given the demo keyset with event engine enabled ... passed in 0.004s
     Given a linear reconnection policy with 3 retries ... passed in 0.000s
     When I subscribe ... passed in 0.001s
-    Then I receive the message in my subscribe response ... passed in 3.007s
+    Then I receive the message in my subscribe response ... passed in 3.006s
     And I observe the following: ... passed in 0.001s
       | type       | name                      |
       | event      | SUBSCRIPTION_CHANGED      |
